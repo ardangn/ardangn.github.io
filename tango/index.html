@@ -82,6 +82,8 @@ p { font-size: 1.04rem; line-height: 1.65; }
   display: inline-block; padding: 8px 14px; background: var(--cream); color: var(--ink);
   border: 3px solid var(--orange-deep); border-radius: 13px; font-family: var(--display); font-weight: 600; font-size: .95rem;
 }
+a.status { text-decoration: none; transition: transform .15s; }
+a.status:hover, a.status:focus-visible { transform: translateY(-2px); }
 
 /* Game modes: sun and moon tiles */
 .modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 26px 0 18px; }
@@ -122,7 +124,7 @@ footer {
 .shots img { flex: 0 0 auto; width: 200px; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 10px 30px #0005; }
 .shots:focus-visible { outline: 3px solid var(--light-orange, #ffb14f); outline-offset: 3px; }
 @media (max-width: 680px) { .shots img { width: 160px; } }
-</style></head><body><header><a class="brand" href="../" title="Red Koala home"><img src="../redkoala-logo.png" alt="Red Koala logo"><span>Home</span></a><nav aria-label="Main"><a href="./">Game</a><a href="privacy.html">Privacy</a><a href="mailto:redkoala64@gmail.com">Support</a></nav></header><main><section class="hero"><div><div class="word" role="img" aria-label="Tango"><span>T</span><span>A</span><span>N</span><span>G</span><span>O</span></div><div class="eyebrow">A little balance. A fresh puzzle.</div><h1>Follow the clues.<br>Find your balance.</h1><p>Fill the grid with suns and moons. Keep every row and column balanced, avoid three matching symbols in a row, and follow the equal and opposite clues.</p><span class="status">Coming soon to Google Play</span></div><img src="tango-icon.png" alt="Tango app icon with sun and moon puzzle tiles"></section>
+</style></head><body><header><a class="brand" href="../" title="Red Koala home"><img src="../redkoala-logo.png" alt="Red Koala logo"><span>Home</span></a><nav aria-label="Main"><a href="./">Game</a><a href="privacy.html">Privacy</a><a href="mailto:redkoala64@gmail.com">Support</a></nav></header><main><section class="hero"><div><div class="word" role="img" aria-label="Tango"><span>T</span><span>A</span><span>N</span><span>G</span><span>O</span></div><div class="eyebrow">A little balance. A fresh puzzle.</div><h1>Follow the clues.<br>Find your balance.</h1><p>Fill the grid with suns and moons. Keep every row and column balanced, avoid three matching symbols in a row, and follow the equal and opposite clues.</p><a class="status" href="https://play.google.com/store/apps/details?id=com.redkoala.tango">&#9654; Play now on Google Play</a></div><img src="tango-icon.png" alt="Tango app icon with sun and moon puzzle tiles"></section>
 <section class="shots" aria-label="Screenshots" tabindex="0">
   <img src="01-200-plus-levels.jpg" alt="Campaign puzzle with sun and moon tiles" loading="lazy" width="200" height="356">
   <img src="02-endless-mode.jpg" alt="Endless mode with a generated puzzle" loading="lazy" width="200" height="356">
